@@ -47,8 +47,9 @@ boost.addEventListener("click", function () {
     phraseBoost.textContent = compliment[indice];
   } while (indice === dernierIndice);
   dernierIndice = indice;
+  phraseBoost.textContent = compliment[indice];
+
 });
-phraseBoost.textContent = compliment[indice];
 
 const calendrier = document.getElementById("calendrier");
 const messageFinal = document.getElementById("messageFinal");
