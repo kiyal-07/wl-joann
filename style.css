@@ -39,7 +39,7 @@ body {
 body::before {
   content: "";
   position: fixed;
-
+inset: -10vh 0;
   background-image: url("picture/noel.jpg");
   top: 0;
   left: 0;
@@ -100,7 +100,7 @@ h1 span {
 
 .caseJour {
   background: var(--violet-dark);
-  border: 2px solid var(--lavande);
+  border: 2px solid var(--violet);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -118,8 +118,8 @@ h1 span {
 
 .verrouillage {
   background: var(--lavande);
-  color: #857d75;
-  border-color: var(--lilas);
+  color: rgba(245,239,224,0.45);
+  border-color: var(--lavande);
   cursor: not-allowed;
   box-shadow: none;
 }
